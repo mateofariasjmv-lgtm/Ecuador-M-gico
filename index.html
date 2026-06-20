@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ecuador Mágico — Turismo & Aventura</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/styles/styles.css">
+</head>
+
+<body>
+  <!-- =========================================================
+       HEADER / NAVEGACIÓN
+       Esta sección contiene el menú principal del sitio.
+       ========================================================= -->
+
+  <header id="header">
+    <!-- Encabezado principal de la página -->
+
+    <nav id="nav">
+      <!-- Barra de navegación -->
+
+      <!-- =========================
+           LOGO DEL SITIO
+           ========================= -->
+      <a href="#inicio" id="logo">
+        <!-- Enlace que lleva al inicio de la página -->
+        🌿 Ecuador <strong>Mágico</strong>
+      </a>
+
+      <!-- =========================
+           MENÚ PRINCIPAL
+           ========================= -->
+  <!-- =========================
+           MENÚ PRINCIPAL
+           ========================= -->
+      <ul id="nav-menu">
+        <!-- Lista de enlaces de navegación -->
+
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <!-- Enlace hacia la sección Inicio -->
+
+        <li><a href="index.html#destinos">Destinos</a></li>
+        <!-- Enlace hacia la sección Destinos -->
+
+        <li><a href="index.html#hoteles">Hoteles</a></li>
+        <!-- Enlace hacia la sección Hoteles -->
+
+        <li><a href="index.html#restaurantes">Restaurantes</a></li>
+        <!-- Enlace hacia la sección Restaurantes -->
+
+        <li><a href="index.html#ofertas">Ofertas</a></li>
+        <!-- Enlace hacia la sección Ofertas -->
+
+        <li><a href="index.html#galeria">Galería</a></li>
+        <!-- Enlace hacia la sección Galería -->
+
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <!-- Enlace hacia la sección Contacto -->
+      </ul>
+      <!-- =========================
+           BOTONES DE ACCIONES
+           ========================= -->
+      <div id="nav-actions">
+        <!-- Contenedor de botones -->
+
+        <button id="theme-toggle" aria-label="Cambiar tema">☀️</button>
+        <!-- Botón para activar modo oscuro/claro -->
+
+        <button id="nav-burger" aria-label="Abrir menú">☰</button>
+        <!-- Botón hamburguesa para menú móvil -->
+      </div>
+
+    </nav>
+  </header>
+
+
+  <!-- =========================================================
+       SECCIÓN HERO / INICIO
+       Presentación principal de la página.
+       ========================================================= -->
+
+  <section id="inicio">
+
+    <!-- Fondo principal con imagen -->
+    <div id="hero-bg">
+      <img
+        src="/assets/imgprincipal.webp"
+        alt="Vista panorámica de Ecuador"
+      />
+    </div>
+
+    <!-- Contenido principal del hero -->
+    <div id="hero-content">
+
+      <!-- Etiqueta decorativa -->
+      <span id="hero-badge">✦ Descubre el corazón del mundo</span>
+
+      <!-- Título principal -->
+      <h1>
+        Ecuador,<br />
+        <em>donde todo</em><br />
+        comienza
+      </h1>
+
+      <!-- Descripción principal -->
+      <p>
+        Cuatro mundos en un solo país: Costa, Sierra, Amazonía y Galápagos.<br />
+        La aventura más biodiversa del planeta te espera.
+      </p>
+
+      <!-- Botones principales -->
+      <div id="hero-cta">
+        <a href="#destinos">Explorar Destinos</a>
+        <a href="#ofertas">Ver Ofertas</a>
+      </div>
+    </div>
+
+    <!-- Indicadores del slider -->
+    <div id="hero-dots">
+      <button data-slide="0" aria-label="Slide 1"></button>
+      <button data-slide="1" aria-label="Slide 2"></button>
+      <button data-slide="2" aria-label="Slide 3"></button>
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN ESTADÍSTICAS
+       Muestra datos importantes sobre Ecuador.
+       ========================================================= -->
+
+  <section id="stats">
+
+    <!-- Estadística individual -->
+    <div class="stat">
+      <span class="stat-num" data-target="17000">17,000</span>
+      <!-- Número animado -->.33333
+
+
+      <p>Especies de plantas</p>
+      <!-- Descripción -->
+    </div>
+
+    <div class="stat">
+      <span class="stat-num" data-target="1600">1,600</span>
+      <p>Especies de aves</p>
+    </div>
+
+    <div class="stat">
+      <span class="stat-num" data-target="24">24</span>
+      <p>Provincias únicas</p>
+    </div>
+
+    <div class="stat">
+      <span class="stat-num" data-target="5">5</span>
+      <p>Sitios Patrimonio UNESCO</p>
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN DESTINOS
+       Muestra destinos turísticos de Ecuador.
+       ========================================================= -->
+<section id="destinos">
+    <header class="section-header">
+        <span class="section-tag">Destinos</span>
+        <h2>Explora las regiones del Ecuador</h2>
+        <p>Descubre la riqueza natural y cultural de cada rincón del país.</p>
+    </header>
+
+    <!-- Ahora estos botones llevan a las páginas separadas -->
+    <div id="filtros">
+        <a class="filtro-btn" href="sierra.html">🏔️ Sierra</a>
+        <a class="filtro-btn" href="costa.html">🌊 Costa</a>
+        <a class="filtro-btn" href="amazonia.html">🌿 Amazonía</a>
+        <a class="filtro-btn" href="galapagos.html">🐢 Galápagos</a>
+    </div>
+</section>
+
+    <!-- Encabezado de sección original (comentado o eliminado si prefieres, 
+         lo he dejado integrado arriba como pediste) -->
+
+    <!-- Grid de tarjetas de destinos -->
+    <div id="destinos-grid">
+
+      <!-- =========================
+           TARJETA DE DESTINO
+           ========================= -->
+      <article class="destino-card" data-region="sierra">
+
+        <!-- Imagen del destino -->
+        <div class="card-img">
+          <img
+            src="/assets/lomas.jpg"
+            alt="Centro histórico de Quito"
+            loading="lazy"
+          />
+
+          <!-- Etiqueta de región -->
+          <span class="region-badge">Sierra</span>
+        </div>
+
+        <!-- Información del destino -->
+        <div class="card-body">
+
+          <h3>Quito</h3>
+          <!-- Nombre del destino -->
+
+          <p>
+            Capital del mundo que no se mueve. Centro histórico Patrimonio de la Humanidad,
+            iglesias barrocas y la mejor gastronomía andina.
+          </p>
+
+          <!-- Información adicional -->
+          <div class="card-meta">
+            <span>📍 Pichincha</span>
+            <span>⭐ 4.9</span>
+          </div>
+
+          <!-- Botón para mostrar más información -->
+          <button class="btn-ver-mas" data-destino="quito">
+            Ver más
+          </button>
+        </div>
+
+      </article>
+
+      <!-- =====================================================
+           Las demás tarjetas funcionan igual:
+           imagen + información + botón.
+           ===================================================== -->
+
+    </div>
+  </section>
+
+
+
+  <!-- =========================================================
+       SECCIÓN HOTELES
+       Muestra opciones de hospedaje.
+       ========================================================= -->
+
+  <section id="hoteles">
+
+    <header class="section-header">
+      <span class="section-tag">Alojamiento</span>
+      <h2>Hoteles de ensueño</h2>
+      <p>
+        Desde haciendas coloniales hasta ecolodges en la selva.
+      </p>
+    </header>
+
+    <!-- Contenedor de hoteles -->
+    <div id="hoteles-grid">
+
+      <!-- Tarjeta individual de hotel -->
+      <article class="hotel-card">
+
+        <!-- Etiqueta de oferta -->
+        <div class="oferta-badge">🔥 Oferta</div>
+
+        <!-- Imagen del hotel -->
+        <div class="card-img">
+          <img
+            src="/assets/casagangotena.jpeg"
+            alt="Casa Gangotena, Quito"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Información del hotel -->
+        <div class="card-body">
+
+          <!-- Encabezado del hotel -->
+          <div class="hotel-top">
+            <h3>Casa Gangotena</h3>
+            <span class="estrellas">★★★★★</span>
+          </div>
+
+          <!-- Ubicación -->
+          <p class="hotel-loc">📍 Centro Histórico, Quito</p>
+
+          <!-- Descripción -->
+          <p>
+            Mansión boutique del siglo XIX con vistas al Plaza de San Francisco.
+          </p>
+
+          <!-- Precios -->
+          <div class="hotel-precio">
+            <span class="precio-tachado">$280</span>
+            <span class="precio-actual">$199 <small>/noche</small></span>
+          </div>
+
+          <!-- Botón de reserva -->
+          <button>Reservar ahora</button>
+        </div>
+
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN RESTAURANTES
+       Muestra restaurantes turísticos.
+       ========================================================= -->
+
+  <section id="restaurantes">
+
+    <header class="section-header">
+      <span class="section-tag">Gastronomía</span>
+      <h2>Sabores que cuentan historias</h2>
+    </header>
+
+    <!-- Grid de restaurantes -->
+    <div id="restaurantes-grid">
+
+      <!-- Tarjeta de restaurante -->
+      <article class="rest-card">
+
+        <!-- Imagen -->
+        <div class="card-img">
+          <img
+            src="/assets/zazu.jpeg"
+            alt="Zazu Restaurante"
+            loading="lazy"
+          />
+
+          <!-- Tipo de restaurante -->
+          <span class="tipo-badge">Contemporáneo</span>
+        </div>
+
+        <!-- Información -->
+        <div class="card-body">
+          <h3>Zazu Restaurante</h3>
+          <p class="rest-loc">📍 Quito</p>
+
+          <p>
+            Restaurante de alta cocina ecuatoriana.
+          </p>
+
+          <!-- Etiquetas descriptivas -->
+          <div class="rest-tags">
+            <span>🍽️ Alta cocina</span>
+            <span>🌿 Ingredientes locales</span>
+            <span>⭐ #1 Ecuador</span>
+          </div>
+        </div>
+
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN OFERTAS
+       Paquetes turísticos promocionales.
+       ========================================================= -->
+
+  <section id="ofertas">
+
+    <header class="section-header">
+      <span class="section-tag">Paquetes</span>
+      <h2>Ofertas que no puedes perder</h2>
+    </header>
+
+    <!-- Grid de ofertas -->
+    <div id="ofertas-grid">
+
+      <!-- Oferta destacada -->
+      <article class="oferta-card destacada">
+
+        <!-- Etiqueta especial -->
+        <div class="oferta-top-badge">⚡ MÁS POPULAR</div>
+
+        <!-- Imagen -->
+        <div class="card-img">
+          <img
+            src="/assets/buceo.avif"
+            alt="Paquete Galápagos"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Información -->
+        <div class="card-body">
+
+          <h3>Galápagos Completo</h3>
+
+          <p>
+            8 días / 7 noches en las islas más mágicas del planeta.
+          </p>
+
+          <!-- Lista de beneficios incluidos -->
+          <ul class="incluye-lista">
+            <li>✅ Vuelos desde Quito incluidos</li>
+            <li>✅ Hotel 4★ en Santa Cruz</li>
+            <li>✅ Guía naturalista certificado</li>
+          </ul>
+
+          <!-- Precios -->
+          <div class="oferta-precio">
+            <div>
+              <span class="precio-tachado">$3,200</span>
+              <span class="precio-grande">$2,490</span>
+            </div>
+
+            <!-- Botón de compra -->
+            <button>Reservar ahora</button>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+    <!-- =========================
+         TEMPORIZADOR DE OFERTAS
+         ========================= -->
+    <div id="oferta-timer">
+
+      <p>⏳ Ofertas válidas por tiempo limitado:</p>
+
+      <!-- Contenedor del contador -->
+      <div id="timer">
+
+        <!-- Días -->
+        <div class="timer-bloque">
+          <span id="timer-dias">00</span>
+          <small>días</small>
+        </div>
+
+        <!-- Horas -->
+        <div class="timer-bloque">
+          <span id="timer-horas">00</span>
+          <small>horas</small>
+        </div>
+
+        <!-- Minutos -->
+        <div class="timer-bloque">
+          <span id="timer-mins">00</span>
+          <small>minutos</small>
+        </div>
+
+        <!-- Segundos -->
+        <div class="timer-bloque">
+          <span id="timer-segs">00</span>
+          <small>segundos</small>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN GALERÍA
+       Muestra imágenes turísticas.
+       ========================================================= -->
+
+  <section id="galeria">
+
+    <header class="section-header">
+      <span class="section-tag">Galería</span>
+      <h2>Ecuador en imágenes</h2>
+    </header>
+
+    <!-- Grid de imágenes -->
+    <div id="galeria-grid">
+
+      <!-- Imagen individual -->
+      <figure class="galeria-item tall">
+
+        <img
+          src="/assets/centro.avif"
+          alt="Quito Colonial"
+          loading="lazy"
+        />
+
+        <!-- Texto descriptivo -->
+        <figcaption>Quito Colonial</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       SECCIÓN CONTACTO
+       Formulario e información de contacto.
+       ========================================================= -->
+
+  <section id="contacto">
+
+    <header class="section-header">
+      <span class="section-tag">Contáctanos</span>
+      <h2>¿Listo para tu aventura?</h2>
+    </header>
+
+    <div id="contacto-grid">
+
+      <!-- =========================
+           FORMULARIO DE CONTACTO
+           ========================= -->
+      <div id="contacto-form-wrap">
+
+        <h3>Envíanos un mensaje</h3>
+
+        <form id="contact-form" novalidate>
+          <!-- Formulario sin validación automática -->
+
+          <!-- Campo nombre -->
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tu nombre completo"
+            />
+
+            <!-- Mensaje de error -->
+            <span class="form-error" id="err-nombre"></span>
+          </div>
+
+          <!-- Campo correo -->
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="tu@email.com"
+            />
+          </div>
+
+          <!-- Campo mensaje -->
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              placeholder="Cuéntanos sobre tu viaje soñado..."
+            ></textarea>
+          </div>
+
+          <!-- Botón enviar -->
+          <button type="submit" id="btn-submit">
+            ✈️ Enviar mensaje
+          </button>
+
+          <!-- Mensaje de éxito -->
+          <div id="form-success" hidden>
+            ✅ ¡Mensaje enviado!
+          </div>
+
+        </form>
+      </div>
+
+
+      <!-- =========================
+           INFORMACIÓN DE CONTACTO
+           ========================= -->
+      <div id="contacto-info">
+
+        <!-- Dirección -->
+        <div class="info-card">
+          <span class="info-icon">📍</span>
+
+          <div>
+            <strong>Oficina Principal</strong>
+            <p>Av. Amazonas N24-196, Quito, Ecuador</p>
+          </div>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="info-card">
+          <span class="info-icon">📞</span>
+
+          <div>
+            <strong>Teléfono</strong>
+            <p>+593 2 255 4400</p>
+          </div>
+        </div>
+
+        <!-- Redes sociales -->
+        <div id="redes-sociales">
+          <p>Síguenos en redes:</p>
+
+          <nav aria-label="Redes sociales">
+            <a href="#">📸 Instagram</a>
+            <a href="#">👥 Facebook</a>
+            <a href="#">🎵 TikTok</a>
+          </nav>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       FOOTER
+       Pie de página.
+       ========================================================= -->
+
+  <footer id="footer">
+
+    <!-- Contenedor principal -->
+    <div id="footer-inner">
+
+      <!-- Columna 1 -->
+      <div class="footer-col">
+        <p id="footer-logo">🌿 Ecuador <strong>Mágico</strong></p>
+
+        <p>
+          Turismo responsable que respeta la naturaleza.
+        </p>
+      </div>
+
+      <!-- Columna 2 -->
+      <div class="footer-col">
+        <h4>Destinos</h4>
+
+        <ul>
+          <li><a href="#destinos">Quito</a></li>
+          <li><a href="#destinos">Galápagos</a></li>
+          <li><a href="#destinos">Montañita</a></li>
+          <li><a href="#destinos">Cuyabeno</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Parte inferior -->
+    <div id="footer-bottom">
+      <p>© 2026 Ecuador Mágico · Hecho con ❤️ desde Quito
+        MATEO FARIAS
+      </p>
+    </div>
+
+  </footer>
+
+
+  <!-- =========================================================
+       MODAL EMERGENTE
+       Se activa con JavaScript.
+       ========================================================= -->
+
+  <div id="modal-overlay" hidden>
+
+    <!-- Ventana modal -->
+    <div
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-titulo"
+    >
+
+      <!-- Botón cerrar -->
+      <button id="modal-close" aria-label="Cerrar">✕</button>
+
+      <!-- Contenido dinámico -->
+      <div id="modal-content">
+        <!-- JavaScript inserta contenido aquí -->
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- =========================================================
+       BOTÓN VOLVER ARRIBA
+       Aparece cuando el usuario baja en la página.
+       ========================================================= -->
+
+  <button
+    id="back-to-top"
+    aria-label="Volver al inicio"
+    hidden
+  >
+    ↑
+  </button>
+<script src="/js/app.js"></script>
+</body>
+</html>
